@@ -1,0 +1,49 @@
+/* ===== Colors =====
+   Variables: define a color once, reuse it everywhere.
+   Change a value here and the whole site updates. */
+:root {
+  --bg: #0f1419;          /* page background (near black) */
+  --text: #d8dee6;        /* main text (soft white) */
+  --muted: #8b98a8;       /* secondary text (gray) */
+  --accent: #4fc3f7;      /* highlight color (light blue) */
+}
+
+/* ===== Whole page ===== */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  max-width: 720px;       /* keep lines short enough to read comfortably */
+  margin: 0 auto;         /* 0 top/bottom, "auto" left/right = centered */
+  padding: 0 1.5rem;      /* breathing room on the sides */
+}
+
+/* ===== Header ===== */
+header {
+  padding: 4rem 0 2rem;
+  border-bottom: 1px solid #2a323c;
+}
+
+h1 {
+  font-size: 2.75rem;
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+  color: var(--accent);
+}
+
+header p {
+  color: var(--muted);
+  margin: 0;
+}
+
+/* ===== Sections ===== */
+section {
+  padding: 2rem 0;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin: 0 0 0.75rem;
+}
